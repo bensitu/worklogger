@@ -6,13 +6,13 @@ tzdata==2026.5
 holidays==0.106
 cryptography==50.0.2
 keyring==25.7.0
-certifi==2026.10.23
-icalendar==7.3.0
+certifi==2026.11.20
+icalendar==7.3.2
 recurring-ical-events==3.8.2
 python-dateutil==2.9.0.post0
 PyJWT==2.15.1
 portalocker==4.4.2
 openpyxl==3.1.5
 et-xmlfile==2.0.0
-boto3==1.43.121
+boto3==1.44.13
 numpy==2.4.6
