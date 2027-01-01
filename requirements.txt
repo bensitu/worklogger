@@ -7,12 +7,12 @@ holidays==0.106
 cryptography==50.0.2
 keyring==25.7.0
 certifi==2026.11.20
-icalendar==7.3.2
-recurring-ical-events==3.8.2
+icalendar==7.3.3
+recurring-ical-events==3.10.3
 python-dateutil==2.9.0.post0
 PyJWT==2.15.1
-portalocker==4.4.2
+portalocker==4.5.0
 openpyxl==3.1.5
 et-xmlfile==2.0.0
-boto3==1.44.13
+boto3==1.45.9
 numpy==2.4.6
