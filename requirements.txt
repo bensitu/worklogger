@@ -4,7 +4,7 @@ PySide6==6.12.0; sys_platform != "linux" or python_version >= "3.12"
 tzlocal==5.4.4
 tzdata==2026.5
 holidays==0.106
-cryptography==50.0.2
+cryptography==51.0.1
 keyring==25.7.0
 certifi==2026.11.20
 icalendar==7.3.2
